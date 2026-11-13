@@ -31,8 +31,6 @@ Don't forget to check out the [colab](https://github.com/comp0088/colab) reposit
 
 * [Lectures](https://www.youtube.com/playlist?list=PLBvN5K10PbTgWue6bo7f7ubRhbnIViSIz)
 * [Slides (PDF, 13.3MB)](4_Linear_Models_Revisited.pdf)
-
-<!--
 * [Recap lecture slides (PDF, 12.4MB)](4_Recap.pdf)
 
 
@@ -47,6 +45,9 @@ Don't forget to check out the [colab](https://github.com/comp0088/colab) reposit
 
 * [Lectures](https://www.youtube.com/playlist?list=PLBvN5K10PbTi4R1vMW7v3wnGv9WpVlDu0)
 * [Slides (PDF, 10.9MB)](6_More_Neural_Networks.pdf)
+
+
+<!--
 * [Recap lecture slides (PDF, 30.5MB)](6_Recap.pdf)
 
 
