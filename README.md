@@ -52,9 +52,6 @@ Don't forget to check out the [colab](https://github.com/comp0088/colab) reposit
 
 * [Lectures](https://www.youtube.com/playlist?list=PLBvN5K10PbTjvWHRwh-i-7K5vn4QM1mb6)
 * [Slides (PDF, 7MB)](7_Clustering.pdf)
-
-
-<!--
 * [Recap lecture slides (PDF, 19.5MB)](7_Recap.pdf)
 
 
@@ -62,6 +59,8 @@ Don't forget to check out the [colab](https://github.com/comp0088/colab) reposit
 
 * [Lectures](https://www.youtube.com/playlist?list=PLBvN5K10PbTilTWl32KdlUCWkHsGdRjGk)
 * [Slides (PDF, 2MB)](8_Mixture_Models.pdf)
+
+<!--
 * [Recap lecture slides (PDF, 54MB)](8_Recap.pdf)
 
 
