@@ -59,8 +59,6 @@ Don't forget to check out the [colab](https://github.com/comp0088/colab) reposit
 
 * [Lectures](https://www.youtube.com/playlist?list=PLBvN5K10PbTilTWl32KdlUCWkHsGdRjGk)
 * [Slides (PDF, 2MB)](8_Mixture_Models.pdf)
-
-<!--
 * [Recap lecture slides (PDF, 54MB)](8_Recap.pdf)
 
 
@@ -68,6 +66,8 @@ Don't forget to check out the [colab](https://github.com/comp0088/colab) reposit
 
 * [Lectures](https://www.youtube.com/playlist?list=PLBvN5K10PbTjgFAJsfjJEAbpOxzmg2xqF)
 * [Slides (PDF, 28MB)](9_Deep_Learning_Applications.pdf)
+
+<!--
 * [Recap lecture slides (PDF, 30MB)](9_Recap.pdf)
 
 
